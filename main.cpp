@@ -1,7 +1,8 @@
-#include "chromeInjection.h"
-#include "helpers.h"
 #include <iostream>
 #include <sstream>
+
+import chromeInjection;
+import helpers;
 
 
 const std::string UNKNOWN_COMMAND = "Unknown command: ";

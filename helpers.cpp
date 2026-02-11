@@ -1,7 +1,11 @@
+module;
+
 #include <string>
 #include <unordered_map>
 
-std::string toLowerCase(std::string str) {
+export module helpers;
+
+export std::string toLowerCase(std::string str) {
 
     for (char& c : str) c = std::tolower(c);
     return str;
@@ -9,7 +13,7 @@ std::string toLowerCase(std::string str) {
 }
 
 
-enum CommandType {
+export enum CommandType {
 
     SEARCH,
     YOUTUBE,
@@ -19,7 +23,7 @@ enum CommandType {
 
 };
 
-std::unordered_map<std::string, CommandType> commandMap = {
+export std::unordered_map<std::string, CommandType> commandMap = {
 
     {"search",  SEARCH},
     {"youtube", YOUTUBE},
